@@ -21,7 +21,7 @@ Layanan keliling reguler dari Ditlantas Polda DIY di wilayah Kabupaten Sleman um
 | **Senin** | Kantor PJR Prambanan | Prambanan, Sleman |
 | **Selasa** | Kantor Kalurahan Condongcatur | Depok, Sleman |
 | **Rabu** | Kantor Kapanewon Godean | Godean, Sleman |
-| **Kamis** | Q Homemart Ringroad Timur | Depok / Maguwoharjo, Sleman |
+| **Kamis** | [Q Homemart Ringroad Timur](https://jogjaterkini.net/berita/jadwal-dan-lokasi-layanan-perpanjangan-sim-di-sleman-3-desember-2026/) | Depok / Maguwoharjo, Sleman |
 | **Jumat (Pekan ke-3 & ke-4)** | Kantor Kalurahan Kalitirto | Berbah, Sleman |
 
 ## Layanan Malam Hari dan Gerai Tetap di Kabupaten Sleman

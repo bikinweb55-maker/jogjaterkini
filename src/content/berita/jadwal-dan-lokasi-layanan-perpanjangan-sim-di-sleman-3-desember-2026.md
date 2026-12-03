@@ -36,3 +36,5 @@ Sebelum mendatangi lokasi pelayanan, pemohon wajib memperhatikan ketentuan admin
   * **Perpanjangan SIM A:** Rp80.000
   * **Perpanjangan SIM C:** Rp75.000
   * *(Catatan: Nominal PNBP tersebut belum termasuk biaya pemeriksaan kesehatan dan tes psikologi di lokasi).*
+
+  [Jadwal Lengkap Sim Keliling Sleman Bulan Desember 2026](https://jogjaterkini.net/berita/jadwal-lengkap-sim-keliling-kabupaten-sleman-bulan-desember-2026/)
