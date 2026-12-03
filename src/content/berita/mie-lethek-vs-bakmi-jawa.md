@@ -8,11 +8,11 @@ author: "redaksi"
 location: "Yogyakarta"
 ---
 
-**YOGYAKARTA —** Banyak orang sudah sangat akrab dengan kelezatan bakmi jawa saat berkunjung ke Yogyakarta. Namun, ada satu lagi kuliner mi legendaris khas Jogja yang pamornya tak kalah memikat, yaitu **mie lethek**. 
+**YOGYAKARTA —** Banyak orang sudah sangat akrab dengan kelezatan bakmi jawa saat berkunjung ke Jogja. Namun, ada satu lagi kuliner serupa khas Jogja yang mungkin kurang dikenal, yaitu **mie lethek**. 
 
 ![Bakmi jawa](https://bikinwebportfolio.my.id/wp-content/uploads/2026/12/bakmi-jawa1.webp)
 
-Jangan terkecoh dengan namanya yang dalam bahasa Jawa berarti "kusam" atau "lusuh". Di balik tampilannya yang jauh dari kesan mengilap, kuliner asli Bantul ini menyimpan karakter tekstur dan sensasi rasa yang sanggup bersaing ketat—bahkan bagi sebagian orang terasa lebih istimewa—dibandingkan bakmi jawa pada umumnya.
+Jangan terkecoh dengan namanya. Dalam bahasa Jawa, lethek itu berarti "kusam" atau "lusuh". Di balik tampilannya yang kusam tersebut, kuliner khas Bantul ini menyimpan karakter rasa yang begitu istimewa dan berkarakter.
 
 ![Mie Lethek](https://bikinwebportfolio.my.id/wp-content/uploads/2026/12/mie-lethek.webp)
 
