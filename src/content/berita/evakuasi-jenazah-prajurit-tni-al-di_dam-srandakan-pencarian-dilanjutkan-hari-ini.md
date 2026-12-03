@@ -10,6 +10,8 @@ location: "Bantul"
 
 **BANTUL —** Operasi pencarian terhadap prajurit aktif TNI Angkatan Laut (AL) berpangkat Kopral Kepala (Kopka), **Yusuf Elbani (52)**, yang terseret arus deras Sungai Progo di kawasan Dam atau Groundsill Srandakan, Kabupaten Bantul, kembali dilanjutkan oleh tim SAR gabungan pada **Kamis (3/12/2026)** pagi.
 
+Baca Juga: [Jenazah Anggota TNI AL Telah Ditemukan Meninggal Dunia di Sungai Progo](https://jogjaterkini.net/berita/hilang-terseret-arus-saat-evakuasi-jenazah-anggota-tni-al-ditemukan-meninggal-di-sungai-progo/)
+
 Korban yang merupakan warga Padukuhan Jopaten, Kalurahan Poncosari, Kapanewon Srandakan, Bantul tersebut diketahui tengah menjalani masa cuti pulang kampung saat insiden nahas itu terjadi.
 
 ## Ringkasan Fakta dan Kronologi Kejadian

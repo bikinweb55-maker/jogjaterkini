@@ -10,7 +10,7 @@ location: "Kulon Progo"
 
 **KULON PROGO —** Tim SAR gabungan akhirnya menemukan jasad **Kopka Yusuf Elbani (52)**, prajurit aktif TNI Angkatan Laut dari kesatuan Lanal Cilacap yang sebelumnya dilaporkan hilang terseret arus di Sungai Progo. Korban ditemukan dalam kondisi meninggal dunia pada **Kamis (3/12/2026)** pagi.
 
-Baca Juga: [Anggota TNI AL Yang Mrninggal Terseret Arus Saat Evakuasi Korban Tenggelam Telah Ditemukan](https://jogjaterkini.net/berita/hilang-terseret-arus-saat-evakuasi-jenazah-anggota-tni-al-ditemukan-meninggal-di-sungai-progo/)
+Baca Juga: [Prajurit TNI AL Terseret Arus Sungai Progo Saat Hendak Evakuasi Jenazah di Dam Srandakan](https://jogjaterkini.net/berita/evakuasi-jenazah-prajurit-tni-al-di_dam-srandakan-pencarian-dilanjutkan-hari-ini/)
 
 Jasad korban pertama kali terdeteksi oleh tim pencarian sekitar pukul **09.04 WIB** dan berhasil dievakuasi ke tepian sungai wilayah **Kapanewon Galur, Kabupaten Kulon Progo**, pada pukul **09.20 WIB**. Lokasi penemuan berjarak sekitar 200 meter dari titik awal korban dilaporkan hanyut, yakni di area *groundsill* atau Dam Srandakan.
 
