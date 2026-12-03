@@ -32,6 +32,8 @@ Kasi Humas Polres Bantul, **Iptu Rita Hidayanto**, membenarkan adanya laporan ke
 
 Untuk mengatasi kondisi tersebut, tim gabungan yang terdiri dari personel **Sat Polairud Polres Bantul**, **Basarnas**, **Palang Merah Indonesia (PMI)**, jajaran kepolisian setempat, serta relawan lokal telah dikerahkan ke titik lokasi. Petugas melakukan penilaian medan (*assessment*), pemantauan aliran sungai, serta menyiapkan peralatan khusus untuk menjangkau target.
 
+Baca Juga: [Prajurit TNI AL Terseret Arus Sungai Progo Saat Hendak Evakuasi Jenazah di Dam Srandakan](https://jogjaterkini.net/berita/evakuasi-jenazah-prajurit-tni-al-di_dam-srandakan-pencarian-dilanjutkan-hari-ini/)
+
 Sementara itu, beredar pula informasi di lapangan bahwa salah satu orang yang terlibat dalam upaya evakuasi awal dilaporkan diduga ikut terseret arus dan tenggelam. Hingga berita ini diturunkan, otoritas setempat masih fokus pada operasi pencarian dan penyelamatan di lokasi serta belum merilis keterangan resmi terkait konfirmasi identitas maupun jumlah pasti korban yang sedang dievakuasi.
 
 Pihak berwenang mengimbau masyarakat dan warga yang memadati sekitar lokasi kejadian agar tetap waspada serta tidak mendekati bibir sungai demi menghindari risiko kecelakaan akibat derasnya arus Sungai Progo.

@@ -33,3 +33,5 @@ Melihat kondisi tersebut, Kopka Yusuf Elbani berinisiatif turun ke sungai menggu
 Sementara itu, jenazah laki-laki tanpa identitas (Mr. X) yang semula hendak dievakuasi oleh Yusuf akhirnya berhasil diangkat dari aliran sungai oleh tim SAR gabungan pada Rabu siang pukul **13.30 WIB**. Jenazah tersebut langsung dibawa ke **Rumah Sakit Bhayangkara Polda DIY** untuk proses identifikasi dan pemeriksaan lebih lanjut.
 
 Adapun upaya pencarian terhadap Kopka Yusuf Elbani yang dilakukan hingga Rabu sore belum membuahkan hasil. Operasi pencarian pun kembali dilanjutkan pada **Kamis (3/12/2026)** pagi oleh tim SAR gabungan dengan memperluas area penyisiran, mencakup jalur darat, tebing di sekitar lokasi kejadian, hingga sepanjang aliran Sungai Progo menuju muara.
+
+Baca Juga: [Proses Evakuasi Dugaan Jenazah di Dam Srandakan Terkendala Arus Deras, Tim SAR Gabungan Dikerahkan](https://jogjaterkini.net/berita/evakuasi-jenazah-dam-srandakan-terkendala-arus-deras/)
