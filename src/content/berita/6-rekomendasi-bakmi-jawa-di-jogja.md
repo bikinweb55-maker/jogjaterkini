@@ -48,9 +48,9 @@ Berlokasi strategis di pojokan Alun-Alun Utara Yogyakarta dan telah eksis sejak 
 
 ### 3. Bakmi Jawa Mbah Hadi (Terban)
 
-![Bakmi Jawa Mbah Hadi](https://bikinwebportfolio.my.id/wp-content/uploads/2026/12/pak-pele1.webp)
+![Bakmi Jawa Mbah Hadi](https://bikinwebportfolio.my.id/wp-content/uploads/2026/12/mbah-hadi1-1.webp)
 
-![Bakmi Jawa Mbah Hadi](https://bikinwebportfolio.my.id/wp-content/uploads/2026/12/pak-pele2.webp)
+![Bakmi Jawa Mbah Hadi](https://bikinwebportfolio.my.id/wp-content/uploads/2026/12/mbah-hadi2.webp)
 
 Jika Anda mencari tempat yang lebih *anti-mainstream* namun sudah lama menjadi langganan warga lokal maupun pemburu kuliner, Mbah Hadi di kawasan Terban (dekat area Tugu Jogja) layak masuk daftar. Kedai ini berlokasi unik di pojok dalam kompleks SPBU Terban dan memiliki dua lantai, lengkap dengan area *semi-outdoor* di bagian belakang yang menghadap Kali Code serta pemandangan *city light* malam hari.
 

@@ -23,7 +23,7 @@ Lantas, apa sebenarnya yang membedakan keduanya, dan mana yang paling pas dengan
 Sebelum membandingkan keduanya secara *head-to-head*, penting untuk memahami bahwa mie lethek sebenarnya adalah salah satu varian spesifik dari keluarga besar bakmi jawa.
 
 * **Apa Itu Bakmi Jawa?**
-  Bakmi Jawa adalah sajian mi tradisional yang berkembang luas di wilayah Yogyakarta dan Jawa Tengah (seperti Gunungkidul, Solo, dan Magelang). Dalam penyajian klasiknya di Jogja, seporsi bakmi jawa umumnya menggunakan mi kuning basah (berbahan tepung terigu dan telur) yang sering kali dicampur dengan bihun (tepung beras)—sebuah kombinasi yang akrab disebut warga lokal sebagai *bakmi campur*.
+  [Bakmi Jawa](https://jogjaterkini.net/berita/6-rekomendasi-bakmi-jawa-di-jogja/) adalah sajian mi tradisional yang berkembang luas di wilayah Yogyakarta dan Jawa Tengah (seperti Gunungkidul, Solo, dan Magelang). Dalam penyajian klasiknya di Jogja, seporsi bakmi jawa umumnya menggunakan mi kuning basah (berbahan tepung terigu dan telur) yang sering kali dicampur dengan bihun (tepung beras)—sebuah kombinasi yang akrab disebut warga lokal sebagai *bakmi campur*.
 
 * **Apa Itu Mie Lethek?**
   Berbeda dengan bakmi jawa yang tersebar di banyak daerah, mie lethek adalah kuliner spesifik khas Kabupaten Bantul, tepatnya berasal dari sentra produksi tradisional di kawasan Srandakan. Kata *lethek* dalam bahasa Jawa berarti "kusam" atau "kotor". Penamaan ini merujuk pada warnanya yang abu-abu kecokelatan alami karena dibuat dari tepung tapioka (pati singkong) dan singkong (gaplek) tanpa proses pemutihan, tanpa pewarna buatan, dan tanpa pengawet.
