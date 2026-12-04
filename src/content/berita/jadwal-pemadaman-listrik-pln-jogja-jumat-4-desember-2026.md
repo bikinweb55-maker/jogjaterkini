@@ -1,10 +1,12 @@
-## title: "Jadwal Pemadaman Listrik PLN Jogja Hari Ini, Jumat 4 Desember 2026: Cek Wilayah Terdampak"
+---
+title: "Jadwal Pemadaman Listrik PLN Jogja Hari Ini, Jumat 4 Desember 2026: Cek Wilayah Terdampak"
 description: "Cek jadwal pemeliharaan dan pemadaman listrik PLN UID Yogyakarta hari ini, Jumat (4/12/2026) pukul 13.00–16.00 WIB di wilayah UP3 Sedayu, Kulon Progo, dan Bantul."
 pubDate: 2026-12-04T05:49:00+07:00
-category: "layanan-publik"
+category: "peristiwa"
 tags: ["Berita Jogja", "Pemadaman Listrik Jogja", "PLN Jogja", "PLN UID Yogyakarta", "Info Pemadaman PLN", "Layanan Publik Jogja"]
 author: "redaksi"
 location: "Yogyakarta"
+---
 
 **YOGYAKARTA —** PT PLN (Persero) Unit Induk Distribusi (UID) Yogyakarta menjadwalkan pemeliharaan dan penguatan jaringan listrik pada hari ini, **Jumat (4/12/2026)**. Kegiatan ini berdampak pada pemadaman listrik sementara di sejumlah wilayah kerja Unit Pelaksana Pelayanan Pelanggan (**UP3**) Sedayu, yang mencakup area Kulon Progo dan sebagian wilayah selatan Yogyakarta/Bantul.
 
