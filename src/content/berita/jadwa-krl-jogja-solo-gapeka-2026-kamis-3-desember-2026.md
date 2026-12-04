@@ -1,5 +1,5 @@
 ---
-title: "Jadwal Baru KRL Jogja–Solo Gapeka 2026 Berlaku Normal pada Kamis, 3 Desember 2026"
+title: "Jadwal Baru KRL Jogja–Solo Gapeka Desember 2026"
 description: "Jadwal baru Gapeka 2026 pada Kamis, 3 Desember 2026. Cek jam keberangkatan relasi Yogyakarta–Palur dan sebaliknya."
 pubDate: 2026-12-03T05:44:00+07:00
 category: "wisata"
