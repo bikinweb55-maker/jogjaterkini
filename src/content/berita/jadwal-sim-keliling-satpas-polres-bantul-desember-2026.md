@@ -14,7 +14,7 @@ location: "Bantul"
 
 | Hari & Tanggal | Jam Pelayanan | Lokasi Layanan | Keterangan / Kuota |
 | :--- | :--- | :--- | :--- |
-| [**Sabtu, 5 Desember 2026 (Malam)**](https://jogjaterkini.net/berita/jadwal-sim-keliling-malam-polresta-sleman-hari-ini-sabtu-5-desember-2026/) | **18.30–20.00 WIB** | Halaman Kantor Parasamya Bantul | Layanan SIM Keliling Malam |
+| [**Sabtu, 5 Desember 2026 (Malam)**](https://jogjaterkini.net/berita/jadwal-sim-keliling-malam-polres-bantul-hari-ini-sabtu-5-desember-2026/) | **18.30–20.00 WIB** | Halaman Kantor Parasamya Bantul | Layanan SIM Keliling Malam |
 | **Selasa (8, 15, 22, 29 Desember 2026)** | **08.00–10.00 WIB** | MPP Bantul / Kantor Pemda Manding (Kompleks Pemda Bantul) | Kuota terbatas **30 orang** per hari |
 | **Kamis, 10 Desember 2026** | **08.00–10.00 WIB** | Halaman Kantor Kapanewon Pandak | Layanan SIM Keliling |
 | **Kamis, 17 Desember 2026** | **08.00–10.00 WIB** | Halaman Pos Polisi Bakulan, Kalurahan Patalan | Layanan SIM Keliling |
