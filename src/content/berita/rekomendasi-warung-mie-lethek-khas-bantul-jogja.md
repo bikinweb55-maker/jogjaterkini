@@ -10,7 +10,11 @@ location: "Bantul"
 
 **BANTUL —** Jika membahas kuliner malam Yogyakarta, bakmi Jawa hampir selalu menduduki daftar teratas. Namun, di balik pamor bakmi Jawa pada umumnya, terdapat satu varian mi tradisional khas Bantul yang tak kalah legendaris dan wajib masuk daftar eksplorasi kuliner: **mi lethek**.
 
+![Mie Lethek Godhok](https://bikinwebportfolio.my.id/wp-content/uploads/2026/12/mie-lethek-1.webp)
+
 Secara harfiah, kata *lethek* dalam bahasa Jawa berarti kusam atau keruh. Sebutan ini merujuk pada warna alami mi yang kecokelatan dan tidak putih bersih, karena terbuat dari tepung tapioka dan gaplek (singkong kering) tanpa tambahan pemutih maupun pengawet. Namun, jangan tertipu oleh namanya. Di balik tampilannya yang sederhana, mi lethek menyimpan tekstur kenyal yang unik, ringan di perut, serta kemampuan menyerap bumbu kaldu yang luar biasa.
+
+![Mie Lethek Goreng](https://bikinwebportfolio.my.id/wp-content/uploads/2026/12/Mie_lethek_3.jpg)
 
 Bagi Anda yang ingin mencicipi kelezatan otentik kuliner tradisional ini saat berkunjung ke Jogja, berikut empat warung mi lethek rekomendasi yang menawarkan pengalaman rasa dan suasana berbeda.
 
