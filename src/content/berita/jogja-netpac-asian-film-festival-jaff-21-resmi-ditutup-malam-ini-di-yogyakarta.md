@@ -34,3 +34,5 @@ Film yang sebelumnya meraih *White Raven Award* di Brussels International Fantas
 Sepanjang penyelenggaraannya tahun ini, JAFF ke-21 mencatatkan partisipasi yang luas dengan memutar sebanyak **254 film** yang berasal dari **34 negara**. Selain pemutaran film di lokasi utama Empire XXI, rangkaian festival juga diramaikan oleh berbagai program diskusi publik dan komunitas, termasuk sesi *Public Presentation* yang digelar di **LPP Yogyakarta** pada pagi hari penutupan.
 
 Antusiasme penonton pada hari terakhir terpantau sangat tinggi, dengan tiket untuk sebagian besar sesi pemutaran malam di studio Empire XXI dilaporkan telah habis terjual. Penutupan JAFF ke-21 sekaligus menandai berakhirnya ruang temu tahunan bagi para pembuat film, kritikus, dan penikmat sinema Asia di Yogyakarta.
+
+**Baca Juga: [Jogja-NETPAC Asian Film Festival ke-21 Resmi Digelar di Yogyakarta dengan Tema INFLUX](https://jogjaterkini.net/berita/jogja-netpac-asian-film-festival-ke-21-resmi-digelar-di-yogyakarta/)
