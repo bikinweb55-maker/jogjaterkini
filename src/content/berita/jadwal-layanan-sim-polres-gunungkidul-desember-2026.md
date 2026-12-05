@@ -69,3 +69,5 @@ Masyarakat yang hendak mengurus SIM di berbagai titik layanan Polres Gunungkidul
 ## Imbauan Pemantauan Jadwal Harian
 
 Jadwal maupun lokasi pelayanan keliling dapat mengalami penyesuaian sewaktu-waktu mengikuti agenda dan kondisi di lapangan, terutama menjelang hari libur nasional atau cuti bersama akhir tahun (seperti **25 Desember 2026**). Masyarakat disarankan untuk mengecek pembaruan jadwal harian melalui akun media sosial resmi **Satlantas Polres Gunungkidul** di Instagram sebelum berangkat ke lokasi pelayanan.
+
+**Baca Juga: [Jadwal SIM Keliling Gunungkidul Malam Ini 5 Desember 2026, Buka di Taman Parkir Pasar Argosari](https://jogjaterkini.net/berita/jadwal-sim-keliling-gunungkidul-malam-ini-5-desember-2026/)**
