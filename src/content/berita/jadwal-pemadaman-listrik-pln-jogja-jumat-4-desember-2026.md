@@ -10,6 +10,8 @@ location: "Yogyakarta"
 
 **YOGYAKARTA —** PT PLN (Persero) Unit Induk Distribusi (UID) Yogyakarta menjadwalkan pemeliharaan dan penguatan jaringan listrik pada hari ini, **Jumat (4/12/2026)**. Kegiatan ini berdampak pada pemadaman listrik sementara di sejumlah wilayah kerja Unit Pelaksana Pelayanan Pelanggan (**UP3**) Sedayu, yang mencakup area Kulon Progo dan sebagian wilayah selatan Yogyakarta/Bantul.
 
+**Baca Juga: [Jadwal Pemadaman Listrik PLN Jogja Hari Ini, Sabtu 5 Desember 2026: Cek Wilayah Terdampak di Imogiri Bantul](https://jogjaterkini.net/berita/jadwal-pemadaman-listrik-pln-jogja-hari-ini-sabtu-5-desember-2026/)
+
 Berdasarkan informasi jadwal pemeliharaan PLN, pemadaman sementara diperkirakan berlangsung selama tiga jam, mulai pukul **13.00 hingga 16.00 WIB**. Pekerjaan teknis ini dilakukan untuk meningkatkan keandalan pasokan listrik serta mencegah potensi gangguan jaringan di masa mendatang.
 
 ## Ringkasan Jadwal dan Wilayah Terdampak Pemeliharaan
