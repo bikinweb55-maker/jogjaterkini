@@ -39,3 +39,6 @@ Sebelum mendatangi lokasi pelayanan, pemohon wajib melengkapi sejumlah berkas ad
 * **Bukti kepesertaan aktif JKN / BPJS Kesehatan**.
 
 Pemohon disarankan datang lebih awal sebelum loket dibuka pukul **19.00 WIB** untuk mengantisipasi antrean dan keterbatasan kuota pelayanan harian.
+
+**Baca Juga:** 
+* **[Jadwal Layanan SIM Polresta Sleman Desember 2026: Satpas, MPP, SIM Keliling Malam, dan SIMMADE](https://jogjaterkini.net/berita/jadwal-layanan-sim-polresta-sleman-desember-2026/)**

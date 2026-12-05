@@ -45,3 +45,5 @@ Masyarakat yang berencana memanfaatkan layanan SIM Keliling Malam Polres Bantul 
 Mengingat kuota pelayanan SIM Keliling Malam biasanya terbatas, pemohon disarankan untuk datang lebih awal sebelum loket pelayanan dibuka pada pukul **18.30 WIB** dan memastikan seluruh dokumen persyaratan telah lengkap.
 
 Untuk memantau pembaruan jadwal maupun informasi terkini terkait pelayanan SIM di wilayah Kabupaten Bantul, masyarakat dapat mengakses kanal resmi Satlantas dan Satpas Polres Bantul melalui akun Instagram `@satlantas_bantul` serta `@satpas_bantul`.
+
+[**Baca Juga : Jadwal Layanan SIM Keliling dan SATPAS Polres Bantul bulan Desember 2026](https://jogjaterkini.net/berita/jadwal-sim-keliling-satpas-polres-bantul-desember-2026/)

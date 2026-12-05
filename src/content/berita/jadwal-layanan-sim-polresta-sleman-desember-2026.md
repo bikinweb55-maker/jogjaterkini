@@ -33,7 +33,7 @@ Berikut detail titik layanan beserta jadwal operasional pelayanan SIM Polresta S
 
 * **Bus SIM Keliling (Layanan Malam)**
   * **Lokasi:** Area lobi **Sleman City Hall (SCH)**.
-  * **Tanggal & Waktu:** Setiap hari Sabtu tanggal **5, 12, dan 19 Desember 2026**, pukul **19.00–21.00 WIB**.
+  * **Tanggal & Waktu:** Setiap hari Sabtu tanggal **[5](https://jogjaterkini.net/berita/jadwal-sim-keliling-malam-polresta-sleman-hari-ini-sabtu-5-desember-2026/), 12, dan 19 Desember 2026**, pukul **19.00–21.00 WIB**.
 
 * **SIM Masuk Desa (SIMMADE)**
   * **Waktu:** Pukul **08.00–11.00 WIB**.

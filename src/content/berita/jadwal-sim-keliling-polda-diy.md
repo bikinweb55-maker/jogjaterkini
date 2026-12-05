@@ -44,11 +44,11 @@ SIM MAMI menjadi pilihan bagi pekerja yang tidak bisa meninggalkan kantor pada j
 
 ## Layanan SIM di Sleman, Kulon Progo, Bantul, dan Gunungkidul
 
-Polresta Sleman melayani perpanjangan di Satpas Polresta Sleman pukul 08.00 sampai 11.00 WIB pada hari Jumat. Polresta Sleman juga membuka layanan di MPP Sleman dan gerai lain, tetapi tidak semuanya beroperasi setiap hari.
+[Polresta Sleman melayani perpanjangan SIM](https://jogjaterkini.net/berita/jadwal-layanan-sim-polresta-sleman-desember-2026/) di Satpas Polresta Sleman pukul 08.00 sampai 11.00 WIB pada hari Jumat. Polresta Sleman juga membuka layanan di MPP Sleman dan gerai lain, tetapi tidak semuanya beroperasi setiap hari.
 
-Polres Kulon Progo menjalankan SIM keliling setiap Selasa di Temon dan setiap Kamis di Kapanewon Nanggulan, pukul 08.00 sampai 12.00 WIB. Pada hari Jumat, layanan hanya tersedia di Satpas 1450 Polres Kulon Progo pukul 08.00 sampai 11.00 WIB.
+[Polres Kulon Progo menjalankan SIM keliling](https://jogjaterkini.net/berita/layanan-sim-kulonprogo-desember-2026-termasuk-layanan-keliling--dan-malam/) setiap Selasa di Temon dan setiap Kamis di Kapanewon Nanggulan, pukul 08.00 sampai 12.00 WIB. Pada hari Jumat, layanan hanya tersedia di Satpas 1450 Polres Kulon Progo pukul 08.00 sampai 11.00 WIB.
 
-Polres Bantul dan Polres Gunungkidul mengumumkan jadwal SIM keliling lewat media sosial resmi Satlantas masing-masing. Warga Bantul juga bisa memakai SIM keliling Ditlantas Polda DIY yang setiap Kamis dan sebagian Jumat berada di Banguntapan.
+[Polres Bantul mengumumkan jadwal SIM keliling](https://jogjaterkini.net/berita/jadwal-sim-keliling-satpas-polres-bantul-desember-2026/) lewat media sosial resmi Satlantas masing-masing. Warga Bantul juga bisa memakai SIM keliling Ditlantas Polda DIY yang setiap Kamis dan sebagian Jumat berada di Banguntapan.
 
 ## Syarat Perpanjangan SIM
 
