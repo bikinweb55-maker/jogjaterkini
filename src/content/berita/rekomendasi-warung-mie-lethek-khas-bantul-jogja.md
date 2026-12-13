@@ -22,7 +22,7 @@ Bagi Anda yang ingin mencicipi kelezatan otentik kuliner tradisional ini saat be
 
 ### 1. Warung Bakmi Lethek Pak Eko (Sewon, Bantul)
 
-Berada di kawasan Dadapan, Timbulharjo, Sewon, Bantul, warung ini dikelola langsung oleh putra tertua almarhum Mbah Jumal—sosok maestro mi lethek legendaris dari Srandakan. Mempertahankan tradisi, seluruh hidangan di sini masih dimasak satu per satu menggunakan tungku arang (*anglo*) yang menghasilkan aroma *smoky* dan rasa kaldu yang *medhok*.
+Berada di kawasan Dadapan, Timbulharjo, Sewon, Bantul, [warung mie lethek ini dikelola langsung oleh Pak Eko](https://jogjaterkini.net/berita/bakmi-lethek-pak-eko-bantul/), putra tertua almarhum Mbah Jumal—sosok maestro mi lethek legendaris dari Srandakan. Mempertahankan tradisi, seluruh hidangan di sini masih dimasak satu per satu menggunakan tungku arang (*anglo*) yang menghasilkan aroma *smoky* dan rasa kaldu yang *medhok*.
 
 * **Menu Andalan:** Bakmi Lethek Godog dan Nyemek dengan tambahan telur bebek. Kuning telur bebek membuat kuahnya menjadi kental, *creamy*, dan berwarna keoranyean. Anda juga bisa memesan pendamping seperti teh poci gula batu yang bisa diisi ulang (*refill*) atau wedang jahe sereh.
 
