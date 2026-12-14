@@ -14,6 +14,8 @@ Rencana penjemputan itu disampaikan Halim saat menghadiri peringatan HUT ke-9 Pu
 
 "Saya sendiri yang akan menjemput warga Bantul yang dipulangkan oleh Pemda DIY melalui Bandara YIA besok Selasa sore," ujar Halim.
 
+**Baca Juga: [44 Warga DIY Terdampak Kerusuhan Papua Dijadwalkan Tiba di YIA Besok](https://jogjaterkini.net/berita/44-warga-diy-terdampak-kerusuhan-papua-dijadwalkan-tiba-di-yia-besok/)**
+
 Meski langkah pemulangan diambil untuk melindungi keselamatan warga, Halim berharap kepulangan mereka ke kampung halaman hanya bersifat sementara. Ia menuturkan, para warga diharapkan dapat kembali merantau ke Papua apabila kondisi keamanan sudah kondusif dan mereka berkehendak untuk kembali.
 
 Halim juga menyinggung kondisi keamanan nasional yang tengah menghadapi sejumlah tantangan, termasuk gejolak di wilayah Papua. Pemkab Bantul menyiapkan penyambutan bagi kedatangan kedelapan warga tersebut setibanya di Bandara YIA.
