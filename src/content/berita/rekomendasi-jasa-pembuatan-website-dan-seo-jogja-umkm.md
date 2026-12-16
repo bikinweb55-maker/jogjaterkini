@@ -26,9 +26,7 @@ Berikut delapan penyedia jasa SEO di Jogja yang dapat dipertimbangkan oleh UMKM 
 
 ## 1. Roofel
 
-[Roofel merupakan agensi SEO](https://roofel.com/jasa-seo) asal Sleman yang menawarkan strategi optimasi komprehensif sesuai dengan tingkat persaingan industri.
-
-Layanan unggulannya mencakup audit teknis *website*, Local SEO, hingga teknik optimasi pencarian modern berbasis kecerdasan buatan (AI Search). 
+Roofel adalah [jasa seo di Jogja](https://roofel.com/jasa-seo), dengan layanan unggulannya mencakup audit teknis *website*, Local SEO, hingga teknik optimasi pencarian modern berbasis kecerdasan buatan (AI Search). 
 
 Layanan ini cocok bagi bisnis skala menengah dan corporate yang membutuhkan penetrasi pasar lebih luas, dengan estimasi investasi Rp4 juta–Rp5 juta per bulan.
 
@@ -70,7 +68,7 @@ Melalui riset mendalam, strategi kata kunci diarahkan langsung pada *query* kome
 
 ## 8. BikinWebJogja
 
-BikinWebJogja merupakan jasa SEO di Jogja yang memberikan layanan mencakup optimasi Local SEO (Google Maps dan konten hyperlocal DIY), SEO dua bahasa (bilingual), serta optimasi technical dan on-page seperti struktur situs dan schema markup. 
+BikinWebJogja merupakan salah satu [jasa SEO di Jogja](https://bikinwebjogja.id/jasa-seo-jogja) yang memberikan layanan mencakup optimasi Local SEO (Google Maps dan konten hyperlocal DIY), SEO dua bahasa (bilingual), serta optimasi technical dan on-page seperti struktur situs dan schema markup. 
 
 Selain itu, mereka menyediakan fondasi SEO awal saat pembuatan website serta paket kampanye SEO bulanan terpisah untuk target ranking yang lebih kompetitif. 
 
