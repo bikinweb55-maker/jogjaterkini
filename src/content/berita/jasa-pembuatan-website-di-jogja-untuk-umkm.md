@@ -43,6 +43,8 @@ Sangat pas untuk usaha kriya, batik, furnitur, oleh-oleh, atau produsen lokal ya
 
 Sesuai untuk *brand* atau toko yang ingin menjual produk secara langsung dengan sistem keranjang belanja, perhitungan ongkos kirim, dan pembayaran otomatis. Jenis ini membantu mengelola stok dan pesanan lebih tertata saat volume penjualan meningkat.
 
+Untuk memahami lebih dalam tentang berbagai jenis website dan peruntukannya dalam menunjang bisnis dan UMKM di Jogja, baca artikel: **[Mengenal Jenis Website yang Sesuai untuk Bisnis dan UMKM di Jogja](https://jogjaterkini.net/berita/mengenal-jenis-website-untuk-bisnis-dan-umkm-di-jogja/)**
+
 ## Harga Jasa Pembuatan Website di Jogja
 
 Rentang harga pembuatan website di Jogja sangat bervariasi tergantung kompleksitas fitur, desain, dan pengelolaan jangka panjang.
