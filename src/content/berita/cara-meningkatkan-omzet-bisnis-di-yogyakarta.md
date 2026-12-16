@@ -26,7 +26,7 @@ Website memberi tempat tetap untuk katalog, harga, dan cara memesan yang tidak b
 
 Untuk usaha jasa seperti rental kendaraan, paket wisata, dan penginapan, website memudahkan calon pelanggan membandingkan pilihan sebelum menghubungi lewat WhatsApp. Usaha produk bisa memakai website sebagai katalog yang mengarahkan pembeli ke toko daring atau pemesanan langsung.
 
-Pelaku usaha yang belum punya tim teknis bisa memakai jasa pembuatan website. Salah satu yang bisa dipertimbangkan adalah [jasa pembuatan website Jogja](https://roofel.com/jasa-pembuatan-website-jogja) dari Roofel di Sleman. Portofolionya mencakup klien hotel bintang 5 seperti Amaranta Prambanan sampai usaha lokal seperti agen paket wisata dan toko online di Kota Yogyakarta. Sebelum memilih penyedia, bandingkan portofolio, isi paket, dan layanan pendampingan setelah website jadi.
+Pelaku usaha yang belum punya tim teknis bisa memakai jasa pembuatan website. Salah satu yang bisa dipertimbangkan adalah menggunakan [jasa pembuatan website Jogja](https://jogjaterkini.net/berita/jasa-pembuatan-website-di-jogja-untuk-umkm/). Namun, sebelum memilih penyedia, bandingkan portofolio, isi paket, dan layanan pendampingan setelah website jadi.
 
 ## 3. Terima Pembayaran QRIS
 
