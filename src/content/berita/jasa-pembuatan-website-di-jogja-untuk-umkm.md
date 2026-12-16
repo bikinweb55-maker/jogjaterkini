@@ -16,7 +16,7 @@ Memiliki website saat ini merupakan salah satu kebutuhan penting bagi UMKM di Jo
 
 ## Alasan Mengapa UMKM di Jogja Perlu Memiliki Website
 
-Berikut ini adalah sejumlah alasan mengapa UMKM di Jogja sebaiknya memiliki website:
+[Mengapa UMKM di Jogja seharusnya memiliki website?](https://jogjaterkini.net/berita/alasan_bisnis_jogja_wajib_punya_website/) Apakah media sosial saja belum cukup? Berikut ini adalah sejumlah alasannya:
 
 * **Meningkatkan kredibilitas dan kepercayaan:** Calon pelanggan, mitra usaha, maupun instansi lebih yakin saat bisnis memiliki domain sendiri dan informasi layanan yang jelas.
 * **Buka 24 jam tanpa batas waktu:** Informasi produk, harga dasar, jam operasional, dan kontak bisa diakses kapan saja oleh warga lokal maupun wisatawan.
@@ -91,7 +91,11 @@ Berikut adalah daftar penyedia layanan pembuatan website di Jogja yang dapat dis
 7. **Lawang Techno:** Beralamat di Condongcatur, Depok, Sleman, Lawang Techno menawarkan layanan desain website yang disertai dengan penyediaan layanan hosting dan periklanan digital untuk menunjang kebutuhan operasional situs web bisnis.
 8. **Bikinwebjogja.id:** Berbasis di Sukoharjo, Ngaglik, Sleman, Bikinwebjogja.id merupakan salah satu [jasa pembuatan website di Jogja](https://bikinwebjogja.id/) yang memberikan jaminan *SEO-friendly* dan desain responsif untuk setiap website yang dibuatnya. 
 
-Layanan ini mencakup pembuatan berbagai jenis website untuk UMKM, seperti profil perusahaan, toko online, hotel, kuliner, hingga lembaga pendidikan di Jogja dengan estimasi pengerjaan 7–14 hari kerja. Paket yang ditawarkan berkisar antara Rp1,9 juta (Starter, maksimal 5 halaman) hingga Rp4,9 juta (Enterprise, fitur *e-commerce* penuh), di mana seluruh paket sudah mencakup domain `.com` selama 1 tahun, hosting SSD, sertifikat SSL gratis, pengaturan dasar SEO, garansi *maintenance* 3 hingga 12 bulan, serta pelatihan pengelolaan konten mandiri melalui CMS. Sebelum memutuskan, pastikan kejelasan kepemilikan domain dan akun hosting, revisi yang disepakati, struktur halaman yang rapi, serta panduan pengelolaan setelah website rilis.
+Layanan ini mencakup pembuatan berbagai jenis website untuk UMKM, seperti profil perusahaan, toko online, hotel, kuliner, hingga lembaga pendidikan di Jogja dengan estimasi pengerjaan 7–14 hari kerja. 
+
+Paket yang ditawarkan berkisar antara Rp1,9 juta (Starter, maksimal 5 halaman) hingga Rp4,9 juta (Enterprise, fitur *e-commerce* penuh), di mana seluruh paket sudah mencakup domain `.com` selama 1 tahun, hosting SSD, sertifikat SSL gratis, pengaturan dasar SEO, garansi *maintenance* 3 hingga 12 bulan, serta pelatihan pengelolaan konten mandiri melalui CMS. 
+
+Sebelum memutuskan, pastikan kejelasan kepemilikan domain dan akun hosting, revisi yang disepakati, struktur halaman yang rapi, serta panduan pengelolaan setelah website rilis.
 
 ## Kesimpulan
 
