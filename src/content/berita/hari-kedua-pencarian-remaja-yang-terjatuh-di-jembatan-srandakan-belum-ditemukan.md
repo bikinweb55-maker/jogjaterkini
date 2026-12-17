@@ -1,5 +1,5 @@
 ---
-title: "Hari Ketiga Pencarian, Remaja yang Terjatuh di Jembatan Srandakan Belum Ditemukan"
+title: "Hari Ke-dua Pencarian, Remaja yang Terjatuh di Jembatan Srandakan Belum Ditemukan"
 description: "Hingga Jumat (18/12/2026) pagi, remaja perempuan yang terjatuh di Sungai Progo kawasan Jembatan Srandakan, Bantul, masih belum ditemukan. Tim SAR lanjutkan pencarian."
 pubDate: 2026-12-18T06:06:00+07:00
 category: "peristiwa"

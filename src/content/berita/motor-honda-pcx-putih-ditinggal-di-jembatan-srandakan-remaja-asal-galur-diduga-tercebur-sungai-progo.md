@@ -19,3 +19,5 @@ Korban merupakan warga Padukuhan Sorogenen, Kalurahan Nomporejo, Kapanewon Galur
 Menindaklanjuti dugaan korban terjatuh atau tercebur ke aliran Sungai Progo, tim SAR gabungan segera diterjunkan ke sekitar lokasi kejadian. Unsur yang terlibat dalam operasi penyisiran meliputi BPBD Bantul, Ditpolairud Polda DIY, Satpolairud Polres Bantul, jajaran polsek setempat, serta para relawan dan warga sekitar.
 
 Hingga berita ini disusun, petugas gabungan masih berfokus menyisir aliran Sungai Progo di sekitar kawasan Jembatan Srandakan sambil mengumpulkan keterangan tambahan dari para saksi di lapangan. Pihak berwenang mengimbau masyarakat yang beraktivitas di sepanjang bantaran sungai agar tetap waspada dan segera melapor apabila melihat tanda-tanda keberadaan korban.
+
+**Baca Juga: [Polisi telah meminta keterangan dari sejumlah saksi, termasuk menemukan tulisan di secarik kertas di kamar korban](https://jogjaterkini.net/berita/hari-kedua-pencarian-remaja-yang-terjatuh-di-jembatan-srandakan-belum-ditemukan/)**
