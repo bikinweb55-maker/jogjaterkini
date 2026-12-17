@@ -1,5 +1,5 @@
 ---
-title: "Delapan Terdakwa Divonis Seumur Hidup, Bupati Bantul Minta Kekerasan Jalanan Tak Terulang"
+title: "Delapan Terdakwa Pembunuhan terhadap Ilham Dwi Saputra Divonis Seumur Hidup, Begini Respon Bupati Bantul "
 description: "Bupati Bantul Abdul Halim Muslih meminta kasus kekerasan jalanan tak terulang usai PN Bantul memvonis delapan terdakwa pembunuhan pelajar dengan hukuman seumur hidup."
 pubDate: 2026-12-17T07:51:00+07:00
 category: "peristiwa"
