@@ -47,7 +47,7 @@ Untuk memahami lebih dalam tentang berbagai jenis website dan peruntukannya dala
 
 ## Harga Jasa Pembuatan Website di Jogja
 
-Rentang harga pembuatan website di Jogja sangat bervariasi tergantung kompleksitas fitur, desain, dan pengelolaan jangka panjang.
+Rentang [harga pembuatan website di Jogja](https://jogjaterkini.net/berita/harga-jasa-pembuatan-website-di-jogja/) sangat bervariasi tergantung kompleksitas fitur, desain, dan pengelolaan jangka panjang.
 
 <div style="overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1.5rem 0;">
   <table style="width: 100%; border-collapse: collapse; min-width: 600px;">
