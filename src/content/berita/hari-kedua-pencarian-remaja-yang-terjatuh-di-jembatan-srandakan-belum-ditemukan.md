@@ -30,4 +30,6 @@ Polisi telah meminta keterangan dari sejumlah saksi, mulai dari pihak keluarga, 
 
 Polres Bantul mengimbau masyarakat untuk tidak berspekulasi maupun menyebarkan informasi yang belum terverifikasi kebenarannya. Masyarakat juga diminta menghormati privasi korban dan keluarga selama Tim SAR gabungan melanjutkan pencarian serta kepolisian mendalami latar belakang peristiwa.
 
-**Baca Juga: [Motor Honda PCX Putih Ditinggal di Jembatan Srandakan, Remaja Asal Galur Diduga Tercebur Sungai Progo](https://jogjaterkini.net/berita/motor-honda-pcx-putih-ditinggal-di-jembatan-srandakan-remaja-asal-galur-diduga-tercebur-sungai-progo/)**
+**Baca Juga:** 
+* **[Motor Honda PCX Putih Ditinggal di Jembatan Srandakan, Remaja Asal Galur Diduga Tercebur Sungai Progo](https://jogjaterkini.net/berita/motor-honda-pcx-putih-ditinggal-di-jembatan-srandakan-remaja-asal-galur-diduga-tercebur-sungai-progo/)**
+* [Hari Ketiga Pencarian di Sungai Progo, 60 Personel SAR Gabungan Sisir Hingga Jembatan Kabanaran](https://jogjaterkini.net/berita/hari-ketiga-pencarian-gadis-pemilik-motor-pcx-di-sungai-progo-sisir-hingga-jembatan-kabanaran/)
