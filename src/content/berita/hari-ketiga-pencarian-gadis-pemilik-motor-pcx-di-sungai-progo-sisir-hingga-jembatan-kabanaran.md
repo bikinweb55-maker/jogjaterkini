@@ -35,6 +35,6 @@ Dari hasil penelusuran awal, korban terekam kamera pengawas mengendarai sepeda m
 
 Polisi juga menemukan sejumlah petunjuk berupa pesan permintaan maaf yang dikirimkan korban melalui grup percakapan sekitar pukul 18.28 WIB, serta secarik kertas berwarna merah muda berisi permintaan untuk menghubungi nomor tertentu yang ditemukan di kamar korban dan pada sepeda motor miliknya.
 
-**Baca Juga: [Tulisan Permintaan Maaf Ditemukan di Kamar Korban dan di Motor Korban](https://jogjaterkini.net/berita/hari-kedua-pencarian-remaja-yang-terjatuh-di-jembatan-srandakan-belum-ditemukan/)**
+**Baca Juga: [Surat Berisi Permintaan Agar Menghubungi Nomor Tertentu Ditemukan di Kamar dan Motor Korban](https://jogjaterkini.net/berita/hari-kedua-pencarian-remaja-yang-terjatuh-di-jembatan-srandakan-belum-ditemukan/)**
 
 Hingga Jumat sore, tim SAR gabungan masih terus bersiaga dan melanjutkan penyisiran di sepanjang aliran Sungai Progo dengan mengutamakan keselamatan personel di tengah kondisi arus sungai yang dinamis.
