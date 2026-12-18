@@ -38,3 +38,5 @@ Polisi juga menemukan sejumlah petunjuk berupa pesan permintaan maaf yang dikiri
 **Baca Juga: [Surat Berisi Permintaan Agar Menghubungi Nomor Tertentu Ditemukan di Kamar dan Motor Korban](https://jogjaterkini.net/berita/hari-kedua-pencarian-remaja-yang-terjatuh-di-jembatan-srandakan-belum-ditemukan/)**
 
 Hingga Jumat sore, tim SAR gabungan masih terus bersiaga dan melanjutkan penyisiran di sepanjang aliran Sungai Progo dengan mengutamakan keselamatan personel di tengah kondisi arus sungai yang dinamis.
+
+**Update Terbaru: [Remaja Pemilik Honda PCX yang Hilang di Jembatan Srandakan Sudah Ditemukan Meninggal Dunia di Perairan Pantai Depok](https://jogjaterkini.net/berita/remaja-pemilik-honda-pcx-di-jembatan-srandakan-ditemukan-meninggal-dunia-di-perairan-pantai-depok/)**

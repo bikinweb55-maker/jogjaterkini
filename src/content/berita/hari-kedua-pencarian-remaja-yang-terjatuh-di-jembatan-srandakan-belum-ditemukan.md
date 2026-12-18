@@ -32,4 +32,4 @@ Polres Bantul mengimbau masyarakat untuk tidak berspekulasi maupun menyebarkan i
 
 **Baca Juga:** 
 * **[Motor Honda PCX Putih Ditinggal di Jembatan Srandakan, Remaja Asal Galur Diduga Tercebur Sungai Progo](https://jogjaterkini.net/berita/motor-honda-pcx-putih-ditinggal-di-jembatan-srandakan-remaja-asal-galur-diduga-tercebur-sungai-progo/)**
-* [Hari Ketiga Pencarian di Sungai Progo, 60 Personel SAR Gabungan Sisir Hingga Jembatan Kabanaran](https://jogjaterkini.net/berita/hari-ketiga-pencarian-gadis-pemilik-motor-pcx-di-sungai-progo-sisir-hingga-jembatan-kabanaran/)
+* **Update Terbaru: [Remaja Pemilik Honda PCX yang Hilang di Jembatan Srandakan Sudah Ditemukan Meninggal Dunia di Perairan Pantai Depok](https://jogjaterkini.net/berita/remaja-pemilik-honda-pcx-di-jembatan-srandakan-ditemukan-meninggal-dunia-di-perairan-pantai-depok/)**
