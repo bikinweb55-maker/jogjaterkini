@@ -1,5 +1,5 @@
 ---
-title: "Hari Ketiga Pencarian di Sungai Progo, 60 Personel SAR Gabungan Sisir Hingga Jembatan Kabanaran"
+title: "Hari Ketiga Pencarian Gadis Pemilik Motor PCX di Sungai Progo, Tim SAR Sisir Hingga Jembatan Kabanaran"
 description: "Sebanyak 60 personel SAR gabungan dibagi menjadi empat SRU untuk mencari pelajar asal Galur yang hanyut di Sungai Progo."
 pubDate: 2026-12-18T14:53:00+07:00
 category: "peristiwa"
