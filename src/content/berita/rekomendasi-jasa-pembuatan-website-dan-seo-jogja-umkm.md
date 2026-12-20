@@ -90,7 +90,7 @@ Layanan ini sangat cocok untuk UMKM yang ingin meningkatkan visibilitas lokal da
 | 7 | **Digibos** | Keyword berorientasi konversi | Sesuai konsultasi |
 | 8 | **BikinWebJogja** | Website *SEO-friendly* siap pakai | Rp1,9–4,9 juta |
 
-*Catatan: Estimasi biaya berdasarkan acuan data publik dan dapat berubah sewaktu-waktu sesuai dengan kesepakatan cakupan kerja.*
+*Catatan: Estimasi [biaya jasa SEO di Jogja](https://jogjaterkini.net/berita/panduan-biaya-jasa-seo-di-jogja/) ini berdasarkan acuan data publik dan dapat berubah sewaktu-waktu sesuai dengan kesepakatan cakupan kerja.*
 
 ---
 
@@ -100,4 +100,6 @@ Layanan ini sangat cocok untuk UMKM yang ingin meningkatkan visibilitas lokal da
 2. **Evaluasi Fondasi Teknis:** Pastikan calon penyedia jasa memberikan jaminan kecepatan akses, tampilan *mobile-friendly*, keamanan SSL, serta *sitemap* yang mudah terindeks oleh bot Google.
 3. **Cermati Portofolio Kerja:** Jangan hanya tergiur desain visual. Periksa pula peringkat kata kunci *website* klien terdahulu yang pernah ditangani.
 4. **Transparansi Skema Biaya:** Tanyakan secara detail perincian biaya domain, hosting tahunan, jumlah artikel bulanan, serta garansi pemeliharaan teknis.
-5. **Prioritaskan Pemahaman Local SEO:** Pilih mitra yang memahami ekosistem bisnis lokal Yogyakarta, termasuk integrasi Google Business Profile dan kata kunci berbasis geografis.
+5. **Prioritaskan Pemahaman Local SEO:** Pilih [mitra yang memahami ekosistem bisnis lokal Yogyakarta](https://jogjaterkini.net/berita/beda-seo-umum-dan-local-seo-jogja/), termasuk integrasi Google Business Profile dan kata kunci berbasis geografis.
+
+**Baca Juga : [Tips Memilih Jasa SEO Jogja Agar Tidak Tertipu dan Boncos](https://jogjaterkini.net/berita/tips-memilih-jasa-seo-di-jogja/)**
