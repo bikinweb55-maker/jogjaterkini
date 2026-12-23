@@ -14,7 +14,7 @@ Berikut adalah 15 destinasi wisata alam di Yogyakarta dan sekitarnya lengkap den
 
 ## Kulon Progo (Pegunungan Menoreh, Waduk & Air Terjun)
 
-### 1. [Ekowisata Sungai Mudal](https://www.google.com/maps/search/?api=1&query=Ekowisata+Sungai+Mudal+Kulon+Progo)
+### 1. [Ekowisata Sungai Mudal](https://jogjaterkini.net/berita/sungai-mudal-kulon-progo-di-perbukitan-menoreh/)
 
 ![Sungai Mudal](https://bikinwebportfolio.my.id/wp-content/uploads/2026/12/mudal2.webp)
 
