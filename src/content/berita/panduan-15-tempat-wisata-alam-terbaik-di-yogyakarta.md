@@ -15,6 +15,9 @@ Berikut adalah 15 destinasi wisata alam di Yogyakarta dan sekitarnya lengkap den
 ## Kulon Progo (Pegunungan Menoreh, Waduk & Air Terjun)
 
 ### 1. [Ekowisata Sungai Mudal](https://www.google.com/maps/search/?api=1&query=Ekowisata+Sungai+Mudal+Kulon+Progo)
+
+![Sungai Mudal](https://bikinwebportfolio.my.id/wp-content/uploads/2026/12/mudal2.webp)
+
 * **Keunggulan Utama:** Pemandian alami berair jernih kebiruan dari mata air pegunungan yang membentuk air terjun bertingkat dan aman untuk berenang bersama keluarga.
 * **Info Praktis:** Tiket masuk kawasan sekitar Rp6.000 dengan tambahan tiket kolam Rp10.000 (jam operasional Senin–Sabtu 08.00–16.00 WIB, Minggu 08.00–16.20 WIB). Jalur menuju lokasi berkelok dan menanjak sehingga pastikan kondisi kendaraan prima.
 
@@ -22,7 +25,7 @@ Berikut adalah 15 destinasi wisata alam di Yogyakarta dan sekitarnya lengkap den
 * **Keunggulan Utama:** Air terjun dua warna (biru toska dan putih jernih) yang dikelilingi tebing batuan alam asri serta dilengkapi wahana *flying fox*.
 * **Info Praktis:** Tiket masuk sekitar Rp11.000 (pembayaran tunai) dan pengunjung perlu berjalan kaki menyusuri jalur setapak dari area parkir (Senin–Jumat 08.00–15.30 WIB, Sabtu–Minggu 08.00–16.00 WIB).
 
-### 3. [Kebun Teh Nglinggo](https://www.google.com/maps/search/?api=1&query=Kebun+Teh+Nglinggo+Kulon+Progo)
+### 3. [Kebun Teh Nglinggo](https://jogjaterkini.net/berita/menikmati-sejuknya-kebun-teh-nglinggo-kulon-progo/)
 * **Keunggulan Utama:** Satu-satunya perkebunan teh di kawasan perbukitan Menoreh Yogyakarta dengan udara sejuk dan jalur *trekking* ringan menuju puncak bukit.
 * **Catatan Akses:** Jalan menuju puncak cukup sempit dan menanjak curam untuk dua mobil berpapasan, sehingga lebih leluasa diakses menggunakan sepeda motor atau kendaraan *off-road* (buka 07.00–18.00 WIB).
 
@@ -36,7 +39,10 @@ Berikut adalah 15 destinasi wisata alam di Yogyakarta dan sekitarnya lengkap den
 * **Keunggulan Utama:** Air terjun bertingkat enam yang terbentuk dari bendungan penahan lahar (*sabo dam*) dengan latar belakang megah Gunung Merapi saat cuaca cerah.
 * **Info Praktis:** Tiket masuk sekitar Rp5.000 tunai dengan area parkir luas (buka 07.00–17.00 WIB). Pengunjung perlu berhati-hati menuruni anak tangga yang cukup curam menuju dasar sungai.
 
-### 6. [Klangon Hills](https://www.google.com/maps/search/?api=1&query=Bukit+Klangon+Merapi+Sleman)
+### 6. [Klangon Hills](https://jogjaterkini.net/berita/bukit-klangon-spot-terbaik-menikmati-gagahnya-merapi-dari-jarak-dekat/)
+
+![Bukit Klangon](https://bikinwebportfolio.my.id/wp-content/uploads/2026/12/klangon3.webp)
+
 * **Keunggulan Utama:** Gardu pandang di lereng selatan Gunung Merapi yang menyuguhkan pemandangan puncak gunung secara dekat tanpa halangan, serta jalur sepeda gunung (*downhill*).
 * **Waktu Terbaik:** Datanglah sebelum pukul 07.30 WIB agar puncak Merapi belum tertutup kabut dan awan tebal.
 
@@ -46,7 +52,10 @@ Berikut adalah 15 destinasi wisata alam di Yogyakarta dan sekitarnya lengkap den
 
 ## Bantul (Hutan Pinus, Kebun Buah & Gua)
 
-### 8. [Hutan Pinus Mangunan](https://www.google.com/maps/search/?api=1&query=Hutan+Pinus+Mangunan+Bantul)
+### 8. [Hutan Pinus Mangunan](https://jogjaterkini.net/berita/menikmati-sejuknya-hutan-pinus-mangunan/)
+
+![Hutan Pinus Mangunan](https://bikinwebportfolio.my.id/wp-content/uploads/2026/12/mangunan2.webp)
+
 * **Keunggulan Utama:** Hutan pinus rindang bersuasana sejuk dengan panggung amfiteater kayu ikonik, penyewaan *hammock*, dan jalur jelajah jip wisata.
 * **Akses:** Dapat dicapai dalam 45–60 menit dari pusat kota melalui jalur perbukitan Imogiri yang beraspal mulus namun berkelok (buka 06.00–18.00 WIB).
 
