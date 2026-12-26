@@ -1,6 +1,6 @@
 ---
 title: "Jadwal Lengkap KRL Jogja–Solo Nataru 2026/2027"
-description: "Simak jadwal lengkap 17 perjalanan KRL Jogja–Solo arah Palur selama libur Nataru 2026/2027, termasuk 3 kereta tambahan dan tarif flat Rp8.000."
+description: "Simak jadwal lengkap 17 perjalanan KRL Jogja–Solo arah Palur selama libur Nataru 2026/2027"
 pubDate: 2026-12-26T13:49:00+07:00
 category: "wisata"
 tags: ["Berita Jogja", "KRL Jogja-Solo", "Jadwal KRL", "Nataru 2026", "Commuter Line", "Transportasi Jogja"]

@@ -1,8 +1,8 @@
 ---
-title: "Laga Penutup Putaran Pertama di Maguwoharjo Tanpa Penonton, PSS Sleman Siap Ladeni Pemuncak Klasemen Persija Jakarta"
-description: "Laga PSS Sleman vs Persija Jakarta di Stadion Maguwoharjo digelar tanpa penonton. Super Elang Jawa siap ladeni pemuncak klasemen pada penutup putaran pertama."
+title: "Laga Penutup PSS Sleman vs Persija Jakarta Putaran Pertama di Maguwoharjo Tanpa Penonton"
+description: "Super Elang Jawa siap ladeni pemuncak klasemen pada penutup putaran pertama."
 pubDate: 2026-12-26T13:56:00+07:00
-category: "olahraga"
+category: "peristiwa"
 tags: ["Berita Sleman", "PSS Sleman", "Persija Jakarta", "BRI Super League", "Stadion Maguwoharjo", "Sepak Bola"]
 author: "redaksi"
 location: "Sleman"
