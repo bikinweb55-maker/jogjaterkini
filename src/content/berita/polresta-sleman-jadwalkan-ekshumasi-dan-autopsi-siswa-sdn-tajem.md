@@ -1,10 +1,12 @@
-## title: "Polresta Sleman Jadwalkan Ekshumasi dan Autopsi Siswa SDN Tajem di Karanganyar Usai Kasus Naik Penyidikan"
-description: "Polresta Sleman menjadwalkan ekshumasi dan autopsi jenazah siswa SDN Tajem di Karanganyar pada Senin (28/12/2026) setelah kasus resmi naik ke tahap penyidikan."
+---
+title: "Polresta Sleman Jadwalkan Ekshumasi dan Autopsi Siswa SDN Tajem Korban Bullying di Karanganyar"
+description: "Polresta Sleman menjadwalkan ekshumasi dan autopsi jenazah siswa SDN Tajem, Usai Kasus Naik Penyidikan."
 pubDate: 2026-12-27T14:44:00+07:00
 category: "peristiwa"
 tags: ["Berita Sleman", "Polresta Sleman", "SDN Tajem", "Ekshumasi", "Autopsi", "Depok Sleman"]
 author: "redaksi"
 location: "Sleman"
+---
 
 **SLEMAN —** Kepolisian Resor Kota (Polresta) Sleman menjadwalkan pelaksanaan ekshumasi atau pembongkaran makam serta autopsi jenazah Raffasya Zayn Mahtif (8), siswa kelas 1 SD Negeri Tajem, Depok, Sleman, pada Senin (28/12/2026). Langkah forensik yang akan dilakukan di Kabupaten Karanganyar, Jawa Tengah, ini ditempuh setelah status perkara tersebut resmi naik ke tahap penyidikan.
 

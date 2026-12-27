@@ -1,10 +1,12 @@
-## title: "Sejumlah Guru di Kulon Progo Masih Nanti Kepastian Pencairan TPG Desember dan THR 2026"
+---
+title: "Sejumlah Guru di Kulon Progo Masih Nanti Kepastian Pencairan TPG Desember dan THR 2026"
 description: "Sejumlah guru di Kulon Progo masih menanti kepastian pencairan TPG Desember 2026 dan THR 2026 hingga akhir tahun di tengah dugaan menipisnya pagu DAK non-fisik."
 pubDate: 2026-12-27T14:51:00+07:00
 category: "pendidikan"
 tags: ["Berita Kulon Progo", "TPG 2026", "THR Guru", "Pendidikan DIY", "DAK Non-Fisik", "Info GTK"]
 author: "redaksi"
 location: "Kulon Progo"
+---
 
 **KULON PROGO —** Sejumlah guru di Kabupaten Kulon Progo, Daerah Istimewa Yogyakarta (DIY), masih menanti kepastian pencairan Tunjangan Profesi Guru (TPG) periode Desember 2026 serta Tunjangan Hari Raya (THR) 2026 hingga penghujung tahun. Ketidakmerataan penyaluran tunjangan tersebut memicu kekhawatiran di kalangan tenaga pendidik menjelang tutup buku anggaran akhir tahun.
 
