@@ -72,6 +72,8 @@ Selain itu, mereka menyediakan fondasi SEO awal saat pembuatan website serta pak
 
 Layanan ini sangat cocok untuk UMKM yang ingin meningkatkan visibilitas lokal dan menjangkau pelanggan potensial di sekitar area bisnisnya secara organik.
 
+* *Alamat:* Gg. Sadewa Jl. Besi Jangkang No. D, RT.01/RW.30, Yopah, Sukoharjo, Kec. Ngaglik, Kabupaten Sleman, Daerah Istimewa Yogyakarta 
+* *Google Maps:* [Lihat lokasi BikinWebJogja | Jasa Pembuatan Website dan SEO](https://maps.app.goo.gl/vPuqTmq6iQM9e2oP8)
 
 ---
 

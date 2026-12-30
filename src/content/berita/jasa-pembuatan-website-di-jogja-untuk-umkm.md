@@ -87,19 +87,29 @@ Sedang mencari jasa pembuatan website di Jogja untuk kebutuhan bisnis Anda? Beri
 1. **Roofel:** Roofel merupakan agensi [jasa pembuatan website jogja SEO friendly](https://roofel.com/jasa-pembuatan-website-jogja) yang telah beroperasi sejak 2015. Roofel menawarkan paket website dengan desain modern dan responsif yang dioptimalkan untuk mesin pencari (SEO) maupun AI, dengan harga mulai kisaran Rp1,2 juta yang sudah mencakup domain dan hosting untuk tahun pertama.
 * *Alamat:* Sleman, Daerah Istimewa Yogyakarta
 * *Google Maps:* [Lihat lokasi Roofel Jogja | Jasa SEO dan Pembuatan Website](https://maps.app.goo.gl/eL2GZLyYHvLAXpuM6)
+
 2. **Jogja Media Web (JMW):** Beralamat di kawasan Caturtunggal, Depok, Sleman, Jogja Media Web melayani pembuatan berbagai jenis situs web mulai dari *landing page*, profil perusahaan (*company profile*), toko online, portal berita, hingga sistem informasi kustom. Selain pengembangan web, penyedia jasa ini juga menyediakan layanan pendukung seperti pengelolaan kampanye Google Ads.
+
 3. **Web Developer Jogja:** Berpusat di area Gowok, Caturtunggal, Depok, Sleman, penyedia layanan ini berfokus membantu pelaku UMKM dan bisnis lokal dalam membangun kehadiran digital. Layanan utamanya mencakup pembuatan website profil usaha serta penguatan identitas merek (*branding*) secara daring.
+
 4. **Zeka Digital:** Berlokasi di Plumbon, Banguntapan, Bantul, Zeka Digital bergerak di bidang pembuatan website sekaligus layanan *internet marketing*. Mereka membantu bisnis di wilayah Jogja untuk membangun situs web yang fungsional dan mengoptimalkannya agar mudah ditemukan di mesin pencari.
+
 5. **MR.FLASH:** Beralamat di Trimulyo, Sleman, MR.FLASH menangani proyek pembuatan website, pengembangan aplikasi, hingga pembuatan media pembelajaran berbasis digital. Penyedia layanan ini melayani kebutuhan perorangan, instansi pendidikan, maupun pelaku usaha.
+
 6. **Matob.id (Matob Creative Studio):** Berlokasi di Margokaton, Seyegan, Sleman, Matob Creative Studio menyediakan jasa desain dan pengembangan website yang dipadukan dengan strategi pemasaran digital untuk membantu menjangkau audiens yang lebih luas.
+
 7. **Lawang Techno:** Beralamat di Condongcatur, Depok, Sleman, Lawang Techno menawarkan layanan desain website yang disertai dengan penyediaan layanan hosting dan periklanan digital untuk menunjang kebutuhan operasional situs web bisnis.
+
 8. **Bikinwebjogja.id:** Berbasis di Sukoharjo, Ngaglik, Sleman, Bikinwebjogja.id merupakan salah satu [jasa pembuatan website di Jogja](https://bikinwebjogja.id/) yang memberikan jaminan *SEO-friendly* dan desain responsif untuk setiap website yang dibuatnya. 
 
 Layanan ini mencakup pembuatan berbagai jenis website untuk UMKM, seperti profil perusahaan, toko online, hotel, kuliner, hingga lembaga pendidikan di Jogja dengan estimasi pengerjaan 7–14 hari kerja. 
 
 Paket yang ditawarkan berkisar antara Rp1,9 juta (Starter, maksimal 5 halaman) hingga Rp4,9 juta (Enterprise, fitur *e-commerce* penuh), di mana seluruh paket sudah mencakup domain `.com` selama 1 tahun, hosting SSD, sertifikat SSL gratis, pengaturan dasar SEO, garansi *maintenance* 3 hingga 12 bulan, serta pelatihan pengelolaan konten mandiri melalui CMS. 
 
-Sebelum memutuskan, pastikan kejelasan kepemilikan domain dan akun hosting, revisi yang disepakati, struktur halaman yang rapi, serta panduan pengelolaan setelah website rilis.
+* *Alamat:* Gg. Sadewa Jl. Besi Jangkang No. D, RT.01/RW.30, Yopah, Sukoharjo, Kec. Ngaglik, Kabupaten Sleman, Daerah Istimewa Yogyakarta 
+* *Google Maps:* [Lihat lokasi BikinWebJogja | Jasa Pembuatan Website dan SEO](https://maps.app.goo.gl/vPuqTmq6iQM9e2oP8)
+
+
 
 ## Kesimpulan
 
