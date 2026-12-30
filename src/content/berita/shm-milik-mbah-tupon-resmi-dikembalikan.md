@@ -1,10 +1,12 @@
-## title: "SHM Milik Mbah Tupon Resmi Dikembalikan Setelah Terjerat Kasus Mafia Tanah di Bantul"
+---
+title: "SHM Milik Mbah Tupon Resmi Dikembalikan Setelah Terjerat Kasus Mafia Tanah di Bantul"
 description: "Bupati Bantul menyerahkan kembali SHM nomor 24451 seluas 1.655 meter persegi milik Mbah Tupon setelah sempat terjerat kasus mafia tanah sejak April 2025."
 pubDate: 2026-12-30T06:43:00+07:00
 category: "peristiwa"
-tags: \["Berita Bantul", "Mbah Tupon", "Mafia Tanah", "Pemkab Bantul", "BPN Bantul", "Hukum"\]
+tags: ["Berita Bantul", "Mbah Tupon", "Mafia Tanah", "Pemkab Bantul", "BPN Bantul", "Hukum"]
 author: "redaksi"
 location: "Bantul"
+---
 
 **BANTUL —** Tupon Hadi Suwarno alias Mbah Tupon, warga Ngentak, Kalurahan Bangunjiwo, Kapanewon Kasihan, Kabupaten Bantul, akhirnya menerima kembali Sertifikat Hak Milik (SHM) atas tanahnya yang sempat menjadi objek perkara mafia tanah sejak April 2025. Penyerahan dokumen pertanahan tersebut dilakukan secara langsung oleh Bupati Bantul Abdul Halim Muslih di ruang kerjanya pada Selasa (29/12/2026).
 

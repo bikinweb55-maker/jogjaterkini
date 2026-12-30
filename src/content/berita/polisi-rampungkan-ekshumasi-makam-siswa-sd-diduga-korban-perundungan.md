@@ -1,10 +1,12 @@
-## title: "Polisi Rampungkan Ekshumasi Makam Siswa SD Diduga Korban Perundungan di Sleman, 15 Saksi Diperiksa"
+---
+title: "Polisi Rampungkan Ekshumasi Makam Siswa SD Diduga Korban Perundungan di Sleman, 15 Saksi Diperiksa"
 description: "Polresta Sleman bersama tim forensik RSUP Dr. Sardjito merampungkan ekshumasi makam RZM (8) di Karanganyar dan telah memeriksa 15 saksi."
 pubDate: 2026-12-30T06:39:00+07:00
 category: "peristiwa"
 tags: ["Berita Sleman", "Polresta Sleman", "Ekshumasi", "Perundungan", "RSUP Dr. Sardjito", "Karanganyar"]
 author: "redaksi"
 location: "Sleman"
+---
 
 **SLEMAN —** Kepolisian Resor Kota (Polresta) Sleman bersama tim kedokteran forensik RSUP Dr. Sardjito telah merampungkan proses ekshumasi atau pembongkaran makam RZM (8), siswa kelas I sekolah dasar (SD) di wilayah Maguwoharjo, Sleman, yang diduga meninggal dunia akibat perundungan.
 
