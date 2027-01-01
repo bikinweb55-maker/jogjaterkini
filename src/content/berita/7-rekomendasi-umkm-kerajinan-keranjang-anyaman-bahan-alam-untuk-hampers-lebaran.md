@@ -81,3 +81,5 @@ Tunggak Semi yang dimiliki oleh Pak Sur, memiliki kualitas produk dan estetika y
 * **Pesan lebih awal:** Pengrajin serat alam dan bambu di Jogja umumnya membatasi pesanan *custom* mulai pertengahan Ramadan karena lonjakan permintaan nasional.
 
 * **Sesuaikan bahan dengan isi hampers:** Gunakan anyaman bambu berventilasi (rantang/besek) untuk hantaran makanan matang agar tidak cepat basi, sementara bahan eceng gondok, pandan, atau rotan lebih ideal untuk produk kering dan barang *lifestyle*.
+
+Baca juga: [Ide Isi Hampers Jogja: Kuliner dan Kriya Khas Jogja](https://jogjaterkini.net/berita/ide-isi-hampers-lebaran-jogja-paduan-kuliner-ikonik-dan-kriya-penuh-makna/)

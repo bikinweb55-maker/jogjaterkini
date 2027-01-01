@@ -1,5 +1,5 @@
 ---
-title: "Ide Isi Hampers Lebaran Jogja: Paduan Kuliner Ikonik dan Kriya Penuh Makna"
+title: "Ide Isi Hampers Lebaran Jogja: Kuliner dan Kriya Khas Jogja"
 description: "Kurasi ide isi hampers Lebaran khas Jogja yang memadukan kuliner tahan lama seperti gudeg kaleng dan bakpia kering dengan kerajinan lokal bernilai guna tinggi."
 pubDate: 2027-01-01T23:36:00+07:00
 category: "ekonomi"
